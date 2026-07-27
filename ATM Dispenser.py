@@ -10,5 +10,5 @@ while serving:
         temp//=100
     print("$100 x ",temp)
     while temp >= 10:
-        tem
+       
 
